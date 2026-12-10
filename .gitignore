@@ -1,0 +1,10 @@
+# Fichiers exclus du dépôt
+EXPLICATIONS_*.md
+MiniProjet_Enonce_HydroFlux.pdf
+
+# Environnement / système
+.github/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
